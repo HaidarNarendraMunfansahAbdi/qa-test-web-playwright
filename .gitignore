@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Test reports & artifacts
+allure-results/
+allure-report/
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
